@@ -14,7 +14,6 @@ public class Mahasiswa {
         this.nim=new SimpleStringProperty(nim);
     }
 
-    //GETTER
     public int getId() {
         return id.get();
     }
@@ -25,7 +24,6 @@ public class Mahasiswa {
         return nim.get();
     }
 
-    //SETTER
     public void setId(int id) {
         this.id.set(id);
     }
