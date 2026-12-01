@@ -15,7 +15,7 @@ public class Main extends Application {
 
         Scene scene = new Scene(loader.load());
 
-        stage.setTitle("Data com.example.praktikum6.Mahasiswa");
+        stage.setTitle("Data Mahasiswa");
         stage.setScene(scene);
         stage.show();
     }
